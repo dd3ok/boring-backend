@@ -93,6 +93,8 @@ py -3 scripts/verify_all.py    # Windows
 
 GitHub Actions에서는 같은 진입점을 Ubuntu, macOS, Windows의 CPython 3.14에서 실행하고, Ubuntu의 CPython 3.11, 3.12, 3.13에서도 실행합니다.
 
+Dependabot은 매주 마이너·패치 업데이트를 Python 검증 도구와 GitHub Actions별로 한 PR씩 묶습니다. 메이저 업그레이드는 개별 검토하고 보안 업데이트는 따로 처리합니다.
+
 ## 평가
 
 Runtime 지침이나 기대 출력이 바뀌면 외부 provider별 runner로 behavior case를 실행하고, discovery metadata나 activation 경계가 바뀌면 trigger case를 실행합니다. 이 저장소에는 평가 입력과 격리 규칙만 두며 runner와 생성 결과는 포함하지 않습니다.

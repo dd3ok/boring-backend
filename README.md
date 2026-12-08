@@ -91,6 +91,8 @@ py -3 scripts/verify_all.py    # Windows
 
 GitHub Actions runs the same entrypoint on CPython 3.14 for Ubuntu, macOS, and Windows, and on CPython 3.11, 3.12, and 3.13 for Ubuntu.
 
+Dependabot groups weekly minor and patch updates into one PR for Python tooling and one for GitHub Actions. Review major upgrades individually. Security updates stay separate from these groups.
+
 ## Evaluation
 
 Use an external provider-specific runner for behavior cases when runtime instructions or expected outputs change, and for trigger cases when discovery metadata or activation boundaries change. This repository stores evaluation inputs and isolation rules, not a runner or generated results.
